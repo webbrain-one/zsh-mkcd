@@ -1,3 +1,5 @@
+
+
 # mkcd
 
 A tiny zsh plugin providing `mkcd`, the canonical `mkdir && cd` helper.
@@ -49,6 +51,8 @@ zinit load azizoid/zsh-mkcd
 antigen bundle azizoid/zsh-mkcd
 ```
 
+Restart your shell or run `source ~/.zshrc` to apply changes.
+
 ## Uninstallation
 
 ### Manual Install
@@ -82,4 +86,3 @@ Remove the `antigen bundle azizoid/zsh-mkcd` line from your `~/.zshrc`.
 ## License
 
 MIT
-
